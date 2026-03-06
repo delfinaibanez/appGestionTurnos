@@ -120,6 +120,7 @@ La base de datos está diseñada en **3FN (Tercera Forma Normal)** con las sigui
 | Transacciones | `crearTurno()` | Usa `beginTransaction/commit/rollBack` para garantizar integridad |
 
 ---
+<img width="3582" height="2502" alt="DER_sistema_turnos" src="https://github.com/user-attachments/assets/4242f514-87e2-4d2e-a9cc-98c5af6acd9a" />
 
 ## 🛠️ Stack Tecnológico
 
